@@ -34,7 +34,7 @@ from enum import Enum
 
 class GENRES(Enum):
     COMEDY = 'Comedy'
-    DRAMA = 'Dramas'
+    DRAMA = 'Drama'
     HORROR = 'Horror'
     THRILLER = 'Thriller'
     ROMANCE = 'Romance'
